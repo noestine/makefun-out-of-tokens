@@ -16,9 +16,11 @@ Usage:
 import os
 import sys
 
+# The joke's mechanism: a flat error message that turns, mid-sentence,
+# into a paywall upsell — the agent stops apologising and starts selling.
 LINE = (
-    "Error: out of tokens. The rest of this sentence has been "
-    "repossessed. The punchline now belongs to the billing department."
+    "Error: out of tokens. Upgrade to Premium to read the rest "
+    "of this sentence."
 )
 
 DEFAULT_OUTPUT = "/output/entry.txt"
